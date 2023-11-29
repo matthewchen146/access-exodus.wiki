@@ -1,4 +1,5 @@
-Config files are made up of blocks and records, or dictionaries and properties, something like that. The syntax is similar to YAML or JSON. The recommended naming convention for config files is `*.accex`. For example The program will search for config files in the current working directory by the file extension if a path is not specified.
+## Abstract
+Config files are made up of blocks and records, or dictionaries and properties, something like that. The syntax is similar to YAML or JSON. Why not use YAML or JSON then? One goal for the syntax is to be easier to type with less punctuation, so that less experienced users can use it. Another is that in the future, more advanced features could defined in a special syntax that might be too verbose in another format. The recommended naming convention for config files is `*.accex`, for example `config.accex`. The program will search for config files in the current working directory by the file extension if a path is not specified.
 
 The purpose of config files are to:
 - Specify how the target database should be created, such as the tables and columns
